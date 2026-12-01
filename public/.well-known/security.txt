@@ -1,0 +1,5 @@
+Contact: mailto:dahejsupport@gmail.com
+Contact: https://www.dahejsupport.com/contact
+Preferred-Languages: en, hi, gu
+Canonical: https://www.dahejsupport.com/.well-known/security.txt
+Policy: https://www.dahejsupport.com/about

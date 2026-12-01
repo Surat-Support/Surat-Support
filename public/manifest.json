@@ -1,0 +1,30 @@
+{
+  "short_name": "Surat Support",
+  "name": "Surat Support — Industrial Business Directory & Requirements Portal",
+  "description": "Find verified suppliers, contractors and submit industrial requirements in Surat Business Hub Gujarat.",
+  "icons": [
+    {
+      "src": "/favicon-square.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-square.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "64x64 32x32 24x24 16x16"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#081324",
+  "theme_color": "#081324",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity", "utilities"]
+}
