@@ -519,7 +519,7 @@ export function CompanyProfilePreview({
                   Plant / Office Location
                 </div>
                 <div className="text-xs sm:text-sm font-semibold text-foreground mt-0.5 leading-snug">
-                  {business.companyAddress || "Surat Business Hub Industrial Zone, Bharuch, Gujarat"}
+                  {business.companyAddress || "Dahej GIDC, Bharuch, Gujarat 392130"}
                 </div>
                 {mapsUrl && (
                   <a
@@ -605,7 +605,7 @@ export function CompanyProfilePreview({
                 </button>
               </div>
               <div className="font-semibold text-foreground leading-relaxed text-sm">
-                {business.companyAddress || "Surat Business Hub, Taluka Vagra, Dist. Bharuch, Gujarat"}
+                {business.companyAddress || "Dahej GIDC, Bharuch, Gujarat 392130"}
               </div>
             </div>
 

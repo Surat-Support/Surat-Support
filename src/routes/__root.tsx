@@ -142,8 +142,10 @@ function RootShell({ children }: { children: ReactNode }) {
         "description": "World's First Smart Industrial Support & Verified B2B Business Directory for Surat Business Hub Gujarat.",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Surat",
+          "streetAddress": "Dahej GIDC",
+          "addressLocality": "Bharuch",
           "addressRegion": "Gujarat",
+          "postalCode": "392130",
           "addressCountry": "IN"
         },
         "contactPoint": {

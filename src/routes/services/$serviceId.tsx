@@ -620,7 +620,7 @@ export function ServiceDetailPage() {
             </div>
             <div className="flex items-center justify-between">
               <span>Coverage:</span>
-              <span className="font-medium text-foreground">Surat Business Hub, Surat, Gujarat</span>
+              <span className="font-medium text-foreground">Dahej GIDC, Bharuch, Gujarat 392130</span>
             </div>
           </div>
         </div>

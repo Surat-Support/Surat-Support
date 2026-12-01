@@ -207,7 +207,7 @@ function ContactPage() {
           </p>
 
           <div className="mt-6 sm:mt-8 space-y-3 sm:space-y-4">
-            <InfoRow icon={MapPin} title="Location" body="Surat Business Hub, Surat, Gujarat" />
+            <InfoRow icon={MapPin} title="Location" body="Dahej GIDC, Bharuch, Gujarat 392130" />
             <InfoRow icon={Phone} title="Phone" body="+91 96015 74966" />
             <InfoRow icon={Mail} title="Email" body="official@dahejsupport.com" />
           </div>

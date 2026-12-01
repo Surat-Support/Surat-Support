@@ -772,7 +772,7 @@ export const sendCompanyLoginOtp = createServerFn({ method: "POST" })
               <tr>
                 <td style="background-color:#090e1f; padding:20px 24px; text-align:center; border-top:1px solid #1e293b;">
                   <div style="font-size:11px; color:#64748b; font-weight:600;">
-                    © ${new Date().getFullYear()} Surat Support • Industrial Business Network • Surat Business Hub, Gujarat
+                    © ${new Date().getFullYear()} Surat Support • Industrial Business Network • Dahej GIDC, Bharuch, Gujarat 392130
                   </div>
                 </td>
               </tr>
@@ -988,7 +988,7 @@ export const sendRegistrationEmail = createServerFn({ method: "POST" })
                   SURAT <span style="color:#f97316;">SUPPORT</span>
                 </div>
                 <div style="font-size:11px; font-weight:600; color:#94a3b8; letter-spacing:2px; text-transform:uppercase; margin-top:4px;">
-                  Surat Industrial Business Network &bull; Surat
+                  Surat Industrial Business Network &bull; Dahej GIDC, Bharuch, Gujarat 392130
                 </div>
               </td>
             </tr>
@@ -1138,7 +1138,7 @@ export const sendRegistrationEmail = createServerFn({ method: "POST" })
             <tr>
               <td style="background-color:#f8fafc; padding:20px 24px; text-align:center; border-top:1px solid #e2e8f0; font-size:11px; color:#94a3b8; line-height:1.5;">
                 &copy; ${new Date().getFullYear()} Surat Support &bull; Surat Industrial Directory Portal<br>
-                Surat Business Hub, Surat, Gujarat &bull; ${buildAutomatedFooterLine(senderEmailDisplay, "Sent automatically")}
+                Dahej GIDC, Bharuch, Gujarat 392130 &bull; ${buildAutomatedFooterLine(senderEmailDisplay, "Sent automatically")}
               </td>
             </tr>
 
@@ -1319,7 +1319,7 @@ export const sendApprovalEmail = createServerFn({ method: "POST" })
                   <p style="font-size:13px; color:#334155; margin:0; line-height:1.6;">
                     Warm regards,<br>
                     <strong style="color:#0f172a; font-size:14px;">Team Surat Support</strong><br>
-                    <span style="font-size:12px; color:#64748b;">Surat Industrial Directory &bull; Surat, Gujarat</span>
+                    <span style="font-size:12px; color:#64748b;">Surat Industrial Directory &bull; Dahej GIDC, Bharuch, Gujarat 392130</span>
                   </p>
                 </div>
 
@@ -1330,7 +1330,7 @@ export const sendApprovalEmail = createServerFn({ method: "POST" })
             <tr>
               <td style="background-color:#f8fafc; padding:20px 24px; text-align:center; border-top:1px solid #e2e8f0; font-size:11px; color:#94a3b8; line-height:1.5;">
                 &copy; ${new Date().getFullYear()} Surat Support &bull; Surat Industrial Directory Portal<br>
-                Surat Business Hub, Surat, Gujarat &bull; ${buildAutomatedFooterLine(senderEmailDisplay, "Sent automatically")}
+                Dahej GIDC, Bharuch, Gujarat 392130 &bull; ${buildAutomatedFooterLine(senderEmailDisplay, "Sent automatically")}
               </td>
             </tr>
 
@@ -1502,7 +1502,7 @@ export const sendContactConfirmationEmail = createServerFn({ method: "POST" })
                   <p style="font-size:13px; color:#334155; margin:0; line-height:1.6;">
                     Warm regards,<br>
                     <strong style="color:#0f172a; font-size:14px;">Team Surat Support</strong><br>
-                    <span style="font-size:12px; color:#64748b;">Surat Industrial Directory &bull; Surat, Gujarat</span>
+                    <span style="font-size:12px; color:#64748b;">Surat Industrial Directory &bull; Dahej GIDC, Bharuch, Gujarat 392130</span>
                   </p>
                 </div>
 
@@ -1513,7 +1513,7 @@ export const sendContactConfirmationEmail = createServerFn({ method: "POST" })
             <tr>
               <td style="background-color:#f8fafc; padding:20px 24px; text-align:center; border-top:1px solid #e2e8f0; font-size:11px; color:#94a3b8; line-height:1.5;">
                 &copy; ${new Date().getFullYear()} Surat Support &bull; Surat Industrial Directory Portal<br>
-                Surat Business Hub, Surat, Gujarat &bull; ${buildAutomatedFooterLine(senderEmailDisplay, "Sent automatically")}
+                Dahej GIDC, Bharuch, Gujarat 392130 &bull; ${buildAutomatedFooterLine(senderEmailDisplay, "Sent automatically")}
               </td>
             </tr>
 
@@ -1852,7 +1852,7 @@ export const sendCandidateApplicationConfirmationEmail = createServerFn({ method
                   <p style="font-size:13px; color:#334155; margin:0;">
                     Best Regards,<br>
                     <strong style="color:#0f172a;">Surat Support Accounting Recruitment Desk</strong><br>
-                    <span style="font-size:12px; color:#64748b;">Surat Industrial Business Network &bull; Surat, Gujarat</span>
+                    <span style="font-size:12px; color:#64748b;">Surat Industrial Business Network &bull; Dahej GIDC, Bharuch, Gujarat 392130</span>
                   </p>
                 </div>
               </td>
@@ -1996,7 +1996,7 @@ export const sendEmployerOtp = createServerFn({ method: "POST" })
             <!-- Footer -->
             <tr>
               <td style="background-color:#f8fafc; padding:20px 24px; text-align:center; border-top:1px solid #e2e8f0; font-size:11px; color:#94a3b8; line-height:1.5;">
-                Surat Support &bull; Corporate Talent Sourcing &bull; Surat Business Hub, Gujarat<br>
+                Surat Support &bull; Corporate Talent Sourcing &bull; Dahej GIDC, Bharuch, Gujarat 392130<br>
                 ${buildAutomatedFooterLine(senderEmailDisplay, "This automated verification email was sent")}
               </td>
             </tr>
@@ -2205,7 +2205,7 @@ export const sendEmployerRequirementConfirmationEmail = createServerFn({ method:
                   <p style="font-size:13px; color:#334155; margin:0;">
                     Best Regards,<br>
                     <strong style="color:#0f172a;">Surat Support Accounting Recruitment Desk</strong><br>
-                    <span style="font-size:12px; color:#64748b;">Surat Industrial Business Network &bull; Surat, Gujarat</span>
+                    <span style="font-size:12px; color:#64748b;">Surat Industrial Business Network &bull; Dahej GIDC, Bharuch, Gujarat 392130</span>
                   </p>
                 </div>
               </td>
